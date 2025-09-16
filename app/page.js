@@ -87,7 +87,7 @@ export default function Home() {
       link: "https://group.mtn.com/our-story/spotlights/mtn-gssc-wins-best-use-of-digital-technology-at-cips-mena-procurement-conference/"
     },
     {
-      title: "Scenario Simulation Optimizer",
+      title: "Strategic Insights Engine",
       tech: "The Hackett Group’s 2022 Digital Awards ",
       description: "The solution leverages AI to segment data for actionable insights: in procurement, it analyzes supplier behavior and applies Game Theory to determine optimal negotiation strategies; in sales, it segments customers to identify the most effective engagement and revenue-maximizing strategies, enabling smarter, data-driven decisions.",
       link: "https://www.thehackettgroup.com/podcast/mtn-group-the-hackett-group-2022-digital-award-winner-source-to-purchase/"
